@@ -6,17 +6,17 @@ function App() {
   return (
     <div className="App">
       <header>
-        <h1>Proyecto One React</h1>
+        <h1>Project #1</h1>
       </header>
       <Menu />
       <main>
-        <h2>Contenido Principal</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore 
-          et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut 
-          aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse 
-          cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
-          sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        <img src="https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2020/05/hipertextual-que-atracadores-casa-papel-usan-mono-rojo-y-caretas-salvador-dali-2020257965.jpg?fit=1600%2C1067&quality=50&strip=all&ssl=1" />
+        <h2>Hades 66</h2>
+        <p>Hades 66, cuyo nombre real es Ángel Yamil Santiago Vázquez, es un rapero y cantante urbano
+           de Guaynabo, Puerto Rico. Su estilo mezcla trap, rap y hip hop, con una propuesta oscura y 
+           callejera que lo ha posicionado como una de las nuevas promesas del género. En 2023 lanzó 
+           su primer álbum El 6EI66EI6, y desde entonces ha logrado éxitos como Emociones —con más de
+            100 millones de reproducciones— y Pacto.</p>
+        <img src="https://images.steamusercontent.com/ugc/2474245935569505368/876556D6E3CCA11A3A82434AE954B3CAF5C4C9DE/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" />
       </main>
       <Footer />
       
